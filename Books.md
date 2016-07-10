@@ -12,6 +12,9 @@
   * Mentioned in Soft Skills
 * [On Writing](https://www.amazon.co.jp/dp/B003BVFZ4Q) (or 『書くことについて』 in Japanese)
   * Mentioned in Soft Skills
+* [The War of Art](https://www.amazon.co.jp/dp/B007A4SDCG) (or 『やりとげる力』 in Japanese)
+* [The Power of Habit: Why We Do What We Do in Life and Business](https://www.amazon.co.jp/dp/B0055PGUYU) (or 『習慣の力』 in Japanese)
+* [The Power of Now: A Guide to Spiritual Enlightenment](https://www.amazon.co.jp/dp/1444700847) (or 『さとりをひらくと人生はシンプルで楽になる』 in Japanese)
 
 ## Books which I've tried but I didn't like it that much
 
