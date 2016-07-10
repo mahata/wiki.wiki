@@ -28,6 +28,7 @@
 * [Clean Code: A Handbook of Agile Software Craftsmanship](https://www.amazon.co.jp/dp/B001GSTOAM)
   * Mentioned in Soft Skills
 * [The Lean Startup](https://www.amazon.co.jp/dp/B004J4XGN6)
+  * Mentioned in Soft Skills
 
 ## Books which I've tried but I didn't like it that much
 
