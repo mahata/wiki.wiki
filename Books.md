@@ -11,6 +11,7 @@
 * Drive: The Surprising Truth About What Motivates Us (or 『モチベーション 3.0』 in Japanese)
   * Mentioned in Soft Skills
 * [On Writing](https://www.amazon.co.jp/dp/B003BVFZ4Q) (or 『書くことについて』 in Japanese)
+  * Mentioned in Soft Skills
 
 ## Books which I've tried but I didn't like it that much
 
