@@ -35,3 +35,4 @@
 * How to Win Friends and Influence People
   * I'll give it another try later
 * The 7 Habits of Highly Effective People
+* ライト、ついてますか
