@@ -36,3 +36,4 @@
   * I'll give it another try later
 * The 7 Habits of Highly Effective People
 * ライト、ついてますか
+* 数学入門 (遠山啓)
