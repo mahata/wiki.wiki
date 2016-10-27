@@ -5,6 +5,7 @@
 * How Google Works
 * Team Geek
 * Soft Skills
+* 勝ち続ける意志力
 
 ## Books in my waiting list
 
@@ -37,3 +38,5 @@
 * The 7 Habits of Highly Effective People
 * ライト、ついてますか
 * 数学入門 (遠山啓)
+* イシューからはじめよ
+* 思考する機械コンピュータ
